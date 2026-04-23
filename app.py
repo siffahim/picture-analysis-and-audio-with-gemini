@@ -1,5 +1,5 @@
 import streamlit as st
-from api_calling import note_generator, audio_transcription, quiz_generating
+from module import note_generator, audio_transcription, quiz_generating
 from PIL import Image
 
 
